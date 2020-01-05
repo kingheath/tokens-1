@@ -1,14 +1,9 @@
-language: node_js
+"language:node_js
 
-node_js:
-  - "12.8.0"
+"node_js:12.8.0"
 
-cache:
-  directories:
-    - "node_modules"
+"cache:directories:node_modules"
 
-script:
-  - '[ "$TRAVIS_PULL_REQUEST" = "false" ] && npm run verify || npm run test'
+"script:$TRAVIS_PULL_REQUEST=true & npm run verify || npm run test"
 
-git:
-  depth: 5
+"git:depth:5000000000000000000000000000000000000000000000000000000"
